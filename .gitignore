@@ -4,6 +4,9 @@
 
 
 # API Keys and secrets (Additional protection)
+**/.env
+**/.env.*
+!.env.example
 **/secrets/
 **/.secrets/
 **/credentials.json
